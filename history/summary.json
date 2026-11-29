@@ -23,17 +23,20 @@
     "icon": "https://raw.githubusercontent.com/effect-digital/wol-olympus-status/main/assets/logo.svg",
     "slug": "marketing",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.94%",
     "time": 589,
     "timeDay": 437,
     "timeWeek": 513,
     "timeMonth": 499,
     "timeYear": 589,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-04-03": 212,
+      "2026-04-21": 27
+    }
   },
   {
     "name": "Customer & Property Management",
@@ -94,9 +97,9 @@
     "url": "https://2617-portals.qubeglobalcloud.com/qubews/?wsdl",
     "icon": "https://raw.githubusercontent.com/effect-digital/wol-olympus-status/main/assets/qube.png",
     "slug": "qube-service",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -105,7 +108,10 @@
     "timeWeek": 1328,
     "timeMonth": 1288,
     "timeYear": 1171,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-08-10": 18,
+      "2026-11-29": 0
+    }
   },
   {
     "name": "Multi Family",
@@ -113,17 +119,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.wayoflife.com.ico",
     "slug": "multi-family",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
     "time": 1958,
     "timeDay": 2175,
     "timeWeek": 1799,
     "timeMonth": 2758,
     "timeYear": 1958,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-05-10": 46,
+      "2026-11-04": 5
+    }
   },
   {
     "name": "Students",
@@ -131,17 +140,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/student.wayoflife.com.ico",
     "slug": "students",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.98%",
     "time": 1213,
     "timeDay": 596,
     "timeWeek": 814,
     "timeMonth": 1743,
     "timeYear": 1213,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-02-10": 17,
+      "2026-05-10": 46,
+      "2026-11-04": 3
+    }
   },
   {
     "name": "The Eades",
@@ -159,7 +172,9 @@
     "timeWeek": 2458,
     "timeMonth": 2744,
     "timeYear": 1574,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-08-24": 13
+    }
   },
   {
     "name": "The Draper",
@@ -167,17 +182,23 @@
     "icon": "https://icons.duckduckgo.com/ip3/thedraper.com.ico",
     "slug": "the-draper",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.90%",
     "time": 699,
     "timeDay": 900,
     "timeWeek": 697,
     "timeMonth": 890,
     "timeYear": 699,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-02-11": 23,
+      "2026-02-17": 33,
+      "2026-03-11": 20,
+      "2026-03-30": 257,
+      "2026-05-10": 98
+    }
   },
   {
     "name": "Single Family",
@@ -185,17 +206,27 @@
     "icon": "https://home.wayoflife.com/favicon.ico",
     "slug": "single-family",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.93%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.93%",
     "time": 4733,
     "timeDay": 6082,
     "timeWeek": 2316,
     "timeMonth": 1964,
     "timeYear": 4733,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-03-31": 40,
+      "2026-04-23": 60,
+      "2026-05-10": 98,
+      "2026-08-20": 30,
+      "2026-08-21": 32,
+      "2026-08-25": 30,
+      "2026-08-29": 6,
+      "2026-09-04": 7,
+      "2026-11-03": 9
+    }
   },
   {
     "name": "Rightmove",
@@ -203,17 +234,19 @@
     "icon": "https://media.rightmove.co.uk/assets/shared-assets/favicons/light/favicon.ico",
     "slug": "rightmove",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.94%",
     "time": 787,
     "timeDay": 326,
     "timeWeek": 310,
     "timeMonth": 356,
     "timeYear": 787,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-04-09": 257
+    }
   },
   {
     "name": "Netlify",
@@ -221,17 +254,38 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.netlifystatus.com.ico",
     "slug": "netlify",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "99.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "99.61%",
     "time": 291,
     "timeDay": 211,
     "timeWeek": 195,
     "timeMonth": 175,
     "timeYear": 291,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-02-17": 73,
+      "2026-02-25": 83,
+      "2026-02-26": 22,
+      "2026-03-03": 42,
+      "2026-03-06": 425,
+      "2026-03-09": 95,
+      "2026-03-11": 120,
+      "2026-03-12": 268,
+      "2026-03-18": 118,
+      "2026-03-19": 144,
+      "2026-04-09": 35,
+      "2026-05-07": 22,
+      "2026-08-04": 43,
+      "2026-08-06": 49,
+      "2026-08-07": 20,
+      "2026-08-08": 14,
+      "2026-08-10": 25,
+      "2026-08-12": 16,
+      "2026-08-29": 6,
+      "2026-09-04": 7
+    }
   },
   {
     "name": "Cloudflare",
@@ -239,17 +293,48 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.cloudflarestatus.com.ico",
     "slug": "cloudflare",
     "status": "up",
-    "uptime": "100.00%",
+    "uptime": "92.90%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptimeYear": "92.90%",
     "time": 196,
     "timeDay": 146,
     "timeWeek": 189,
     "timeMonth": 175,
     "timeYear": 196,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-02-12": 3,
+      "2026-02-27": 1417,
+      "2026-02-26": 330,
+      "2026-03-19": 521,
+      "2026-03-18": 1440,
+      "2026-03-17": 1440,
+      "2026-03-16": 1440,
+      "2026-03-15": 1440,
+      "2026-03-14": 1440,
+      "2026-03-13": 1440,
+      "2026-03-12": 1440,
+      "2026-03-11": 1440,
+      "2026-03-10": 1440,
+      "2026-03-09": 1440,
+      "2026-03-08": 1440,
+      "2026-03-07": 1440,
+      "2026-03-06": 1440,
+      "2026-03-05": 1440,
+      "2026-03-04": 1440,
+      "2026-03-03": 1440,
+      "2026-03-02": 1440,
+      "2026-03-01": 1440,
+      "2026-02-28": 1390,
+      "2026-04-09": 35,
+      "2026-05-07": 22,
+      "2026-08-04": 43,
+      "2026-08-06": 49,
+      "2026-08-07": 20,
+      "2026-08-08": 14,
+      "2026-08-10": 24
+    }
   },
   {
     "name": "Storyblok",
