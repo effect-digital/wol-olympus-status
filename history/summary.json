@@ -97,20 +97,20 @@
     "url": "https://2617-portals.qubeglobalcloud.com/qubews/?wsdl",
     "icon": "https://raw.githubusercontent.com/effect-digital/wol-olympus-status/main/assets/qube.png",
     "slug": "qube-service",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 1171,
-    "timeDay": 1110,
-    "timeWeek": 1328,
-    "timeMonth": 1288,
-    "timeYear": 1171,
+    "time": 1173,
+    "timeDay": 1341,
+    "timeWeek": 1358,
+    "timeMonth": 1297,
+    "timeYear": 1173,
     "dailyMinutesDown": {
       "2026-08-10": 18,
-      "2026-11-29": 0
+      "2026-11-29": 3
     }
   },
   {
